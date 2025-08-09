@@ -232,3 +232,86 @@ function basicCalculator(num1, num2, operator_sign) {
 console.log('Exercise 9 Result:', basicCalculator(10, 5, "subtract"));
 
 
+
+//levelup 
+
+/*
+Exercise 10: calculateGrade()
+
+Define a function called calculateGrade. 
+It should take a numerical score and return the corresponding letter 
+grade (A, B, C, D, F). 
+
+For example, 90 and above yields an 'A', 80-89 is a 'B', 
+and 70-79 is a 'C', 60-69 is a 'D' and anything lower than a 60 is an 'F'.
+
+Example: calculateGrade(100) should return A.
+
+Complete the exercise in the space below:
+*/
+
+
+function calculateGrade(score) {
+      if (score <= 100 && score >= 90) {
+        return "A"
+    }else if (score <= 89 && score >= 80){
+        return "B"
+}  else if(score <=79 && score >= 70){
+    return num1 * num2
+
+ } else if (score <=69 && score >= 60){
+    return "C"
+
+} else if (score <= 60){
+    return "F"
+}
+  
+}
+
+console.log('Exercise 10 Result:', calculateGrade(85));
+
+
+/*
+Exercise 11: createUsername()
+
+Define a function called createUsername. 
+It should take a first name and a last name and return a username. 
+
+The username should be a combination of the following:
+- The first three letters of the first name.
+- The first three letters of the last name.
+- The total character count of the first and last name combined.
+
+Example: createUsername('Samantha', 'Green') should return 'SamGre13'.
+
+Complete the exercise in the space below:
+*/
+
+function createUsername(first, last){
+    let first_slice= first.slice(0, 3);
+    let last_slice= last.slice(0,3);
+    names_length= first.length + last.length
+
+return first_slice + last_slice + names_length
+
+}
+
+console.log('Exercise 11 Result:', createUsername("Samantha", "Green"));
+
+
+/*
+Exercise 12: numArgs()
+
+Challenge yourself with numArgs. 
+This function should return the count of arguments passed to it when called.
+
+Complete the exercise in the space below:
+*/
+
+//actually looked this one up and found the arguments thing but if there's another way to solve it I'd be interested. 
+const numArgs = function() { 
+    return arguments.length
+ }
+
+
+console.log('Exercise 12 Result:', numArgs(1, 2, 3, 4));
